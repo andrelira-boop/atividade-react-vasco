@@ -4,11 +4,11 @@ function Rodape() {
       <div className="container">
         <div className="row g-3">
           <div className="col-md-4">
-            <h4 className="titulo-vasco fs-3">✠ Vasco da Gama</h4>
+            <h4 className="fs-4 fw-bold">✠ Vasco da Gama</h4>
             <p className="text-secondary mb-0">Orgulho do Gigante da Colina.</p>
           </div>
           <div className="col-md-4">
-            <h4 className="h6 text-uppercase texto-ouro">Links</h4>
+            <h4 className="h6 text-uppercase text-warning">Links</h4>
             <a
               className="link-light"
               href="https://vasco.com.br/"
@@ -19,7 +19,7 @@ function Rodape() {
             </a>
           </div>
           <div className="col-md-4">
-            <h4 className="h6 text-uppercase texto-ouro">Atividade</h4>
+            <h4 className="h6 text-uppercase text-warning">Atividade</h4>
             <p className="text-secondary mb-0">Desenvolvimento Web · React JS + Bootstrap</p>
           </div>
         </div>

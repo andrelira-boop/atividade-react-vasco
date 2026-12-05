@@ -32,14 +32,14 @@ const curiosidades = [
 function CartaoPerfil() {
   return (
     <div>
-      <section className="hero text-white d-flex align-items-center">
+      <section className="bg-dark text-white py-5">
         <div className="container py-5">
-          <div className="texto-ouro text-uppercase mb-2">Futebol · História</div>
-          <h1 className="titulo-vasco display-2">Gigante da Colina</h1>
+          <div className="text-warning text-uppercase mb-2">Futebol · História</div>
+          <h1 className="display-3 fw-bold text-uppercase">Gigante da Colina</h1>
           <p className="lead col-md-6">
             Mais de um século de história, resistência e paixão do Club de Regatas Vasco da Gama.
           </p>
-          <a href="#historia" className="btn btn-ouro btn-lg">
+          <a href="#historia" className="btn btn-warning btn-lg">
             Ler mais
           </a>
         </div>
@@ -47,19 +47,19 @@ function CartaoPerfil() {
 
       <section className="bg-white text-dark py-5" id="historia">
         <div className="container">
-          <h2 className="titulo-vasco display-5 mb-4">Ficha do clube</h2>
+          <h2 className="display-6 fw-bold text-uppercase mb-4">Ficha do clube</h2>
           <div className="row g-3 mb-5">
             {ficha.map((item) => (
               <div key={item.rotulo} className="col-6 col-md-4">
                 <div className="border rounded p-3 h-100">
-                  <div className="texto-ouro small text-uppercase fw-bold">{item.rotulo}</div>
+                  <div className="text-secondary small text-uppercase fw-bold">{item.rotulo}</div>
                   <div className="fs-5">{item.valor}</div>
                 </div>
               </div>
             ))}
           </div>
 
-          <h2 className="titulo-vasco display-5 mb-4">Linha do tempo</h2>
+          <h2 className="display-6 fw-bold text-uppercase mb-4">Linha do tempo</h2>
           <div className="row g-3">
             {marcos.map((marco) => (
               <div key={marco.ano} className="col-md-6 col-lg-4">
@@ -77,18 +77,18 @@ function CartaoPerfil() {
         </div>
       </section>
 
-      <section className="py-5" id="titulos" style={{ background: "#f5f5f5" }}>
+      <section className="bg-light py-5" id="titulos">
         <div className="container">
-          <h2 className="titulo-vasco display-5 text-dark mb-4">Títulos de destaque</h2>
+          <h2 className="display-6 fw-bold text-uppercase text-dark mb-4">Títulos de destaque</h2>
           <div className="row g-3">
             {titulos.map((t) => (
               <div key={t.nome} className="col-sm-6 col-lg-3">
-                <div className="card card-topo-ouro border-0 shadow-sm h-100">
+                <div className="card border-0 shadow-sm h-100">
                   <div className="card-header bg-dark text-white text-center py-3">
-                    <span className="titulo-vasco fs-3">{t.nome}</span>
+                    <span className="fs-5 fw-bold">{t.nome}</span>
                   </div>
                   <div className="card-body text-center text-dark">{t.detalhe}</div>
-                  <div className="card-footer bg-black text-white text-center fw-bold fs-4">
+                  <div className="card-footer bg-warning text-dark text-center fw-bold fs-4">
                     {t.ano}
                   </div>
                 </div>
@@ -100,15 +100,15 @@ function CartaoPerfil() {
 
       <section className="bg-dark text-white py-5" id="curiosidades">
         <div className="container">
-          <h2 className="titulo-vasco display-5 text-center mb-4">Curiosidades do Gigante</h2>
+          <h2 className="display-6 fw-bold text-uppercase text-center mb-4">Curiosidades do Gigante</h2>
           <div className="row g-3">
             {curiosidades.map((c) => (
               <div key={c.titulo} className="col-md-4">
-                <div className="card card-sobre-imagem border-0 text-white h-100 d-flex justify-content-end">
-                  <div className="card-body d-flex flex-column justify-content-end">
-                    <h3 className="titulo-vasco fs-2">{c.titulo}</h3>
+                <div className="card bg-black text-white border-secondary h-100">
+                  <div className="card-body">
+                    <h3 className="fs-3 fw-bold">{c.titulo}</h3>
                     <p>{c.texto}</p>
-                    <a href="#topo" className="texto-ouro fw-bold text-decoration-none">
+                    <a href="#topo" className="text-warning fw-bold text-decoration-none">
                       Voltar ao topo
                     </a>
                   </div>

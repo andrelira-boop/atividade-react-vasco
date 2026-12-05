@@ -29,7 +29,7 @@ function Cabecalho() {
           </nav>
           <div className="flex-fill text-center fs-1 lh-1">✠</div>
           <div className="flex-fill text-end">
-            <a href="#titulos" className="btn btn-ouro">
+            <a href="#titulos" className="btn btn-warning">
               Títulos
             </a>
           </div>
